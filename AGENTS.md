@@ -1,0 +1,46 @@
+# Local working instructions
+
+## Purpose
+
+This repository presents a public working proposal for distinct community opportunities on Minjerribah. Each place has its own purpose, people, authority and participation decision. Selected capabilities may be shared only where the relevant people choose that relationship.
+
+## Voice
+
+- Use Australian English and plain language.
+- Always write Ready S.E.T. Co-op, never Ready S.E.T. without Co-op.
+- Always use the Noonuccal spelling.
+- Do not name private individuals.
+- Use neutral, invitational language without pretending proposals are approved.
+- Avoid the word "can" where it sounds like permission or authority being granted.
+- Do not rank 7 Mile above other sites or describe it as the lead, heart, centre or owner of a network.
+- Keep 7 Mile first in the main navigation because it is the immediate planning conversation, not because it governs another place.
+- Keep known facts, working proposals and future possibilities visibly separate.
+- Do not claim to speak for families, cultural authorities, organisations, service providers, government or landholders.
+
+## Boundaries
+
+- Country does not become an asset of a company, charity or cooperative.
+- Operating on a site does not transfer ownership of Country or cultural authority.
+- Ready S.E.T. Co-op is proposed and is not currently registered.
+- Strange But True is the existing sole-trader seed business.
+- The proposed 41/39/20 Indigenous-majority company is initially and predominantly a 7 Mile vehicle. It does not automatically extend to other sites.
+- The 13.4 acre figure is a working map measurement inside the 7 Mile firebreak, not a surveyed boundary.
+- 82 Claytons Road is a separate future possibility awaiting more information.
+- Do not imply clinical treatment, property access, planning approval, funding readiness or organisational participation.
+
+## Visual system
+
+- Distinct from the Cultural Intelligence Node while clearly related through cross-links.
+- Deep paper-bark charcoal, warm sand, lagoon blue, sunrise coral and leaf green.
+- Canvas and CSS may carry abstract network visuals. They are not maps or surveyed site plans.
+- Meaningful content remains visible without JavaScript.
+- Motion respects reduced-motion settings.
+
+## Navigation and checks
+
+- The main header links to Home, 7 Mile, Places, Vehicles, Connections and Sources, in that order.
+- Each major theme has a substantial page of its own.
+- Every public page appears in the human-readable site map.
+- Every public page has previous and next navigation and a return-to-top control.
+- External links open in a new tab with secure relationship attributes.
+- Run `npm run check` before publishing.

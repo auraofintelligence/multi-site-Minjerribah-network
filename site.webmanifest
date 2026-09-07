@@ -1,0 +1,13 @@
+{
+  "name": "Minjerribah Community Sites",
+  "short_name": "Community Sites",
+  "description": "7 Mile and distinct Minjerribah opportunities across culture, living, recovery, safety, housing, aged care, longevity and useful work.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5efde",
+  "theme_color": "#111d1b",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
