@@ -29,9 +29,16 @@ const mainNavigation = [
   ["index.html", "Home"],
   ["seven-mile.html", "7 Mile"],
   ["places.html", "Places"],
-  ["structure.html", "Vehicles"],
+  ["ballow-road.html", "9 Ballow Road"],
+  ["mens-recovery.html", "Men's recovery"],
+  ["women-children.html", "Women and children"],
+  ["housing.html", "Housing"],
+  ["ageing-longevity.html", "Aged care and longevity"],
+  ["claytons-road.html", "82 Claytons Road"],
+  ["structure.html", "Vehicles and money"],
   ["connections.html", "Connections"],
-  ["sources.html", "Sources"],
+  ["sources.html", "Sources and status"],
+  ["sitemap.html", "Site map"],
 ];
 
 const errors = [];
@@ -49,12 +56,21 @@ for (const file of htmlFiles) {
   } else {
     let previousIndex = -1;
     for (const [page, label] of mainNavigation) {
-      const index = navMatch[0].indexOf(`href="${page}"`);
+      const needle = `href="${page}"`;
+      const index = navMatch[0].indexOf(needle);
       if (index < 0) errors.push(`${file}: navigation is missing ${label}`);
+      if (index >= 0 && navMatch[0].indexOf(needle, index + needle.length) >= 0) errors.push(`${file}: navigation repeats ${label}`);
       if (index >= 0 && index < previousIndex) errors.push(`${file}: ${label} is out of navigation order`);
       if (index >= 0) previousIndex = index;
     }
   }
+
+  const expectedCurrent = publicPages.includes(file) ? file : null;
+  const currentLinks = navMatch ? [...navMatch[0].matchAll(/<a\b[^>]*href="([^"]+)"[^>]*aria-current="page"/g)].map((match) => match[1]) : [];
+  if (expectedCurrent && (currentLinks.length !== 1 || currentLinks[0] !== expectedCurrent)) {
+    errors.push(`${file}: current-page highlight does not match ${expectedCurrent}`);
+  }
+  if (!expectedCurrent && currentLinks.length) errors.push(`${file}: unexpected current-page highlight`);
 
   if (!source.includes('class="to-top"')) errors.push(`${file}: missing return-to-top control`);
   if (!source.includes('class="route-nav"')) errors.push(`${file}: missing previous/next navigation`);

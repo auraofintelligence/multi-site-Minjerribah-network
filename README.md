@@ -141,6 +141,8 @@ Community wealth, mutuals and longer-lived asset structures provide a separate f
 
 The visual system uses large DM Sans type, high contrast, glass and metallic card surfaces, distinct page heroes, a reading-progress line, gentle parallax, scroll reveals, a pointer follower on desktop and a floating section guide on longer pages.
 
+The solid all-pages menu lists all 13 public pages directly. It uses three columns on wide screens, two on tablets and one scrollable column on phones.
+
 Reduced-motion preferences disable non-essential animation. Mobile layouts keep full-size text and collapse the section guide rather than shrinking it.
 
 ## Related public work

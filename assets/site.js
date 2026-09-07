@@ -1,5 +1,6 @@
 const menuButton = document.querySelector("[data-menu-button]");
 const siteNav = document.querySelector("[data-site-nav]");
+const menuLabel = menuButton?.querySelector("[data-menu-label]");
 
 const progress = document.createElement("div");
 progress.className = "scroll-progress";
@@ -7,16 +8,54 @@ progress.setAttribute("aria-hidden", "true");
 document.body.append(progress);
 
 if (menuButton && siteNav) {
+  const menuLinks = [...siteNav.querySelectorAll("a")];
+  const backgroundSelector = ".skip-link, .brand, main, .route-nav, .site-footer, .to-top, .follow-rail";
+  siteNav.inert = true;
+  siteNav.setAttribute("aria-hidden", "true");
+
+  function setMenu(open, restoreFocus = false) {
+    menuButton.setAttribute("aria-expanded", String(open));
+    if (menuLabel) menuLabel.textContent = open ? "Close" : "Menu";
+    siteNav.inert = !open;
+    siteNav.setAttribute("aria-hidden", String(!open));
+    siteNav.classList.toggle("open", open);
+    document.body.classList.toggle("menu-open", open);
+    document.querySelectorAll(backgroundSelector).forEach((element) => { element.inert = open; });
+
+    if (open) {
+      requestAnimationFrame(() => (siteNav.querySelector('[aria-current="page"]') || menuLinks[0])?.focus());
+    } else if (restoreFocus) {
+      menuButton.focus();
+    }
+  }
+
   menuButton.addEventListener("click", () => {
     const open = menuButton.getAttribute("aria-expanded") === "true";
-    menuButton.setAttribute("aria-expanded", String(!open));
-    siteNav.classList.toggle("open", !open);
+    setMenu(!open, open);
   });
 
   siteNav.addEventListener("click", (event) => {
     if (event.target.closest("a")) {
-      menuButton.setAttribute("aria-expanded", "false");
-      siteNav.classList.remove("open");
+      setMenu(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (menuButton.getAttribute("aria-expanded") !== "true") return;
+    if (event.key === "Escape") {
+      setMenu(false, true);
+      return;
+    }
+    if (event.key !== "Tab") return;
+    const focusable = [menuButton, ...menuLinks];
+    const first = focusable[0];
+    const last = focusable.at(-1);
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
     }
   });
 }

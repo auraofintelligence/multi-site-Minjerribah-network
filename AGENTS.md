@@ -38,7 +38,7 @@ This repository presents a public working proposal for distinct community opport
 
 ## Navigation and checks
 
-- The main header links to Home, 7 Mile, Places, Vehicles, Connections and Sources, in that order.
+- The solid all-pages menu links to all 13 public pages, with Home first, then 7 Mile, then Places, followed by every detail and context page.
 - Each major theme has a substantial page of its own.
 - Every public page appears in the human-readable site map.
 - Every public page has previous and next navigation and a return-to-top control.
