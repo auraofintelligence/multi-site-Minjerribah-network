@@ -6,7 +6,7 @@
 
 ## Description
 
-7 Mile and distinct Minjerribah opportunities across living, culture, recovery, safety, housing, aged care, longevity and community wealth.
+Public working concepts for 7 Mile and other Minjerribah sites and services across living, culture, sand sport, screen work, recovery, safety, housing, ageing, research and community wealth.
 
 ## Website
 
@@ -31,7 +31,10 @@ https://auraofintelligence.github.io/multi-site-Minjerribah-network/
 - makerspace
 - digital-twins
 - australia
+- sand-sports
+- screen-culture
+- outdoor-cinema
 
 ## Short social description
 
-7 Mile is the immediate on-Country site in view. Other Minjerribah opportunities retain their own people, purpose, permissions and decisions while selected connections remain open for exploration.
+7 Mile and other distinct Minjerribah site and service ideas, including Sand and Screen, with source trails and links to related public work.

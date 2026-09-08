@@ -12,7 +12,7 @@ const htmlFiles = entries
 const publicPages = [
   "index.html",
   "seven-mile.html",
-  "places.html",
+  "sand-screen.html",
   "ballow-road.html",
   "mens-recovery.html",
   "women-children.html",
@@ -28,20 +28,22 @@ const publicPages = [
 const mainNavigation = [
   ["index.html", "Home"],
   ["seven-mile.html", "7 Mile"],
-  ["places.html", "Places"],
+  ["sand-screen.html", "Sand and Screen"],
   ["ballow-road.html", "9 Ballow Road"],
-  ["mens-recovery.html", "Men's recovery"],
+  ["mens-recovery.html", "Men's camp"],
   ["women-children.html", "Women and children"],
-  ["housing.html", "Housing"],
+  ["housing.html", "Housing pathways"],
   ["ageing-longevity.html", "Aged care and longevity"],
   ["claytons-road.html", "82 Claytons Road"],
-  ["structure.html", "Vehicles and money"],
-  ["connections.html", "Connections"],
-  ["sources.html", "Sources and status"],
+  ["structure.html", "Funding pathways"],
+  ["connections.html", "Related public work"],
+  ["sources.html", "Source trail"],
   ["sitemap.html", "Site map"],
 ];
 
 const errors = [];
+
+if (htmlFiles.includes("places.html")) errors.push("Retired duplicate page remains: places.html");
 
 for (const page of publicPages) {
   if (!htmlFiles.includes(page)) errors.push(`Missing page: ${page}`);
@@ -59,6 +61,7 @@ for (const file of htmlFiles) {
       const needle = `href="${page}"`;
       const index = navMatch[0].indexOf(needle);
       if (index < 0) errors.push(`${file}: navigation is missing ${label}`);
+      if (index >= 0 && !navMatch[0].includes(`>${label}</a>`)) errors.push(`${file}: navigation label is not ${label}`);
       if (index >= 0 && navMatch[0].indexOf(needle, index + needle.length) >= 0) errors.push(`${file}: navigation repeats ${label}`);
       if (index >= 0 && index < previousIndex) errors.push(`${file}: ${label} is out of navigation order`);
       if (index >= 0) previousIndex = index;
@@ -83,6 +86,8 @@ for (const file of htmlFiles) {
   if (/[\u2013\u2014]/.test(source)) errors.push(`${file}: contains an en dash or em dash`);
   if (/\bcan\b/i.test(source)) errors.push(`${file}: contains the authority-prone word can`);
   if (/status-pill|section-kicker/.test(source)) errors.push(`${file}: contains an eyebrow treatment`);
+  if (/Minjerribah Sites and Services Workbench/.test(source)) errors.push(`${file}: contains the retired umbrella title`);
+  if (/auraofintelligence\.github\.io\/aura-health-twin/.test(source)) errors.push(`${file}: links to the Aura Health Twin holding page as if it were finished`);
   if (/7 Mile is the (?:lead|heart)|7 Mile leads|first on-Country|grow around it/i.test(source)) {
     errors.push(`${file}: contains ranking or centre-of-network language`);
   }
@@ -137,6 +142,8 @@ for (const asset of [
 }
 
 const manifest = JSON.parse(await readFile(join(rootPath, "site.webmanifest"), "utf8"));
+if (manifest.name !== "Minjerribah Site and Service Ideas") errors.push("site.webmanifest: incorrect public name");
+if (manifest.short_name !== "Site Ideas") errors.push("site.webmanifest: incorrect short name");
 for (const icon of manifest.icons || []) {
   try {
     await access(join(rootPath, icon.src));
@@ -151,6 +158,38 @@ if (!/@media[^{}]*max-width:[^{]+\{[\s\S]*?html\s*\{[^}]*font-size:\s*17px/s.tes
   errors.push("styles.css: mobile base text is not locked to 17px");
 }
 if (/font-size:\s*\.[0-9]+rem/.test(css)) errors.push("styles.css: contains text smaller than the base size");
+if (/theme-ribbon|cursor-orb|network-canvas/.test(css)) errors.push("styles.css: contains a retired motion treatment");
+if (/animation:[^;]*infinite/.test(css)) errors.push("styles.css: contains a perpetual animation");
+
+const siteScript = await readFile(join(rootPath, "assets/site.js"), "utf8");
+if (!siteScript.includes('document.documentElement.classList.add("js")')) errors.push("site.js: reveal motion is not progressively enhanced");
+if (/\.menu-button/.test(siteScript.match(/querySelectorAll\([^\n]+/g)?.find((line) => line.includes("magnetic")) || "")) {
+  errors.push("site.js: menu button should not use magnetic movement");
+}
+
+const sitemap = await readFile(join(rootPath, "sitemap.xml"), "utf8");
+for (const page of publicPages) {
+  const ending = page === "index.html" ? "/</loc>" : `/${page}</loc>`;
+  if (!sitemap.includes(ending)) errors.push(`sitemap.xml: missing ${page}`);
+}
+
+const sandScreen = await readFile(join(rootPath, "sand-screen.html"), "utf8");
+if (!sandScreen.includes("Dunwich, Amity and Point Lookout")) errors.push("sand-screen.html: missing the three-town location frame");
+if (!sandScreen.includes("10 to 12 Ballow Road")) errors.push("sand-screen.html: missing the earlier Ballow Road location study");
+if (!sandScreen.includes("quartz silica sand was loaded")) errors.push("sand-screen.html: missing the supplied newer location history");
+if (!sandScreen.includes("https://auraofintelligence.github.io/ballow-road-sand-screen-hub/")) errors.push("sand-screen.html: missing the detailed research link");
+if (/360|pannellum|site-360|evidence-map/i.test(sandScreen)) errors.push("sand-screen.html: includes the excluded 360 material");
+
+const sevenMile = await readFile(join(rootPath, "seven-mile.html"), "utf8");
+if (!sevenMile.includes("Gemini Flash guestimate")) errors.push("seven-mile.html: illustrative land budget is missing its guestimate label");
+if (!sevenMile.includes("Vertical Tower Farm and Seedling Hub")) errors.push("seven-mile.html: missing the 1,000 square metre tower farm allocation");
+if (!/about eight footy fields/i.test(sevenMile) || !sevenMile.includes("about 74 m² each") || !sevenMile.includes("about 65 m² each")) errors.push("seven-mile.html: missing the plain-language scale and per-place footprints");
+if (/Hard Figures/i.test(sevenMile)) errors.push("seven-mile.html: presents the guestimate as hard figures");
+
+const readme = await readFile(join(rootPath, "README.md"), "utf8");
+if (/DM Sans|pointer follower|Public status language|auraofintelligence\.github\.io\/aura-health-twin/.test(readme)) {
+  errors.push("README.md: contains stale design or Aura Health Twin information");
+}
 
 if (errors.length) {
   console.error(errors.join("\n"));

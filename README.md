@@ -1,149 +1,73 @@
-# Minjerribah Community Sites
+# Minjerribah Site and Service Ideas
 
 **Public website:** [https://auraofintelligence.github.io/multi-site-Minjerribah-network/](https://auraofintelligence.github.io/multi-site-Minjerribah-network/)
 
 **Repository:** [https://github.com/auraofintelligence/multi-site-Minjerribah-network](https://github.com/auraofintelligence/multi-site-Minjerribah-network)
 
-## What this project is
+## Purpose
 
-Minjerribah Community Sites is a public working space for several opportunities being explored concurrently.
+This is a public workbench for 7 Mile and other Minjerribah site and service ideas. It brings together the information supplied so far, open questions, related public projects and source trails, including a site-neutral Sand and Screen proposal.
 
-7 Mile is the immediate on-Country site in the current planning work. Other places and service themes remain distinct, with their own people, purpose, permissions, organisations and timing. Showing them together does not create central ownership or authority.
+The subjects include living, cultural and research residencies, short stays, recovery, safety, housing, aged care, longevity, rejuvenation research, technology, making, repair, training and community wealth.
 
-The wider field includes culture, permanent living, short stays, art and science residencies, technology, making, recovery, safety, housing, aged care, longevity, anti-ageing research, digital twins, public learning, cooperative work and community wealth.
+The website is not an organisation or decision-making body. Participation, permissions, site access and cultural decisions sit with the relevant people.
 
-## Site architecture
+## Thirteen public pages
 
-The website separates subjects that were previously crowded into each other:
+### Start
 
-- `index.html` provides a short orientation and opens the main pathways.
-- `seven-mile.html` concentrates on the physical 7 Mile site, capacity, layout and proposed uses.
-- `places.html` is a visual directory rather than a duplicate summary page.
-- `ballow-road.html` explores 9 Ballow Road as an accessible public place in Dunwich.
-- `mens-recovery.html` explores a separate alcohol and drug free men's recovery camp.
-- `women-children.html` holds the distinct safe-place opportunity for women and children.
-- `housing.html` explores transitions from short stays and crisis towards stable homes and ageing in place.
-- `ageing-longevity.html` gives aged care, longevity and anti-ageing research a full page.
-- `claytons-road.html` brings together the 82 Claytons Road site record and its separate possibility space.
-- `structure.html` separates donations, grants, investment, trading income, cooperative work and Country.
-- `connections.html` links the strongest related public ecosystem projects.
-- `sources.html` explains status language, evidence boundaries and what remains unresolved.
-- `sitemap.html` gives people a complete human-readable guide to every public page.
+- [`index.html`](index.html): direct entry to 7 Mile and the other site, service and research ideas.
+- [`seven-mile.html`](seven-mile.html): 7 Mile site information, an illustrative full-site guestimate, possible uses and related public labs.
+- [`sand-screen.html`](sand-screen.html): a site-neutral all-ages mix of sand sport, outdoor cinema, local screen work and practical roles, with several locations under consideration.
 
-Every substantial page has its own generated concept hero until local photography is available.
+### Sites and services
 
-## 7 Mile working picture
+- [`ballow-road.html`](ballow-road.html): 9 Ballow Road as a possible Dunwich public doorway, with the fuller proposal in the Ready S.E.T. Co-op Trust Hub.
+- [`mens-recovery.html`](mens-recovery.html): the separate surf-side men's alcohol and drug free camp concept.
+- [`women-children.html`](women-children.html): questions for a separate safe place for women and children whose location and design would be shaped with relevant women.
+- [`housing.html`](housing.html): pathways from immediate shelter through supported transition, stable housing and ageing in place.
+- [`ageing-longevity.html`](ageing-longevity.html): aged care, longevity, rejuvenation research, Aura Health Twin and possible service or site conversations.
+- [`claytons-road.html`](claytons-road.html): the supplied 82 Claytons Road site record and the ideas being explored around it.
 
-The site is currently described as approximately **15 acres** overall.
+### Funding and references
 
-The first map measurement inside the existing firebreak records approximately:
+- [`structure.html`](structure.html): possible roles for a 7 Mile commercial company, purpose-specific not-for-profit bodies, Ready S.E.T. Co-op, Strange But True, C-Hour and community wealth work.
+- [`connections.html`](connections.html): independent related public projects grouped by purpose.
+- [`sources.html`](sources.html): direct inputs, public projects and background documents awaiting an upload decision.
+- [`sitemap.html`](sitemap.html): a plain directory of every public page.
+
+## 7 Mile working reference
+
+The current site description is approximately **15 acres**.
+
+The supplied Google Maps trace follows the existing firebreak and records:
 
 - **54,281.67 square metres**
 - **5.43 hectares**
 - **13.4 acres**
 - **1.02 kilometres** around the measured path
 
-The measured line follows a firebreak and is not a surveyed property boundary. The wider claimed area is larger.
+The trace is not a surveyed property boundary. The wider claimed area is larger.
 
-The site has been described through local on-ground knowledge as flat, dry scrub clearly raised above the nearby marsh and creek. Existing access includes the firebreak and a vehicle turning area. An existing handmade dwelling is proposed for later shared use after a prefabricated expandable home is established.
+The 7 Mile capacity tiles use a Gemini Flash land-use guestimate. It treats the full working map area as usable for one arithmetic exercise. Its footprints, bay counts and allocations are illustrative rather than surveyed or design-confirmed figures.
 
-An early middle-density discussion range includes:
+The current arithmetic guestimate explores:
 
-- 15 to 25 expandable 40-foot buildings
-- 8 to 15 smaller 20-foot buildings
-- 25 to 45 flexible caravan, bus, mini-van and tent places
-- 30 to 60 permanent residents
-- 15 to 30 medium-term art, science and cultural residents
-- 40 to 80 short-term visitors during busy periods
-- ceremony and yarning space, gardens, food forest, marquees, shade, makerspace, Tip Loop work, material storage, quiet areas and substantial retained scrub
+- 70 container-based buildings with shared kitchens, cold storage, amenities, decks and shaded aprons
+- about 65 flexible places for vans, swags, tents, caravans, rigs, buses and house trucks
+- sandy access tracks and vehicle loops
+- ceremony and cultural grounds, food forest, gardens, nursery, commons, water harvesting and a Vertical Tower Farm and Seedling Hub
 
-This range is not maximum packing, a final layout or a commitment.
+This is a discussion exercise, not a final layout or commitment.
 
-## Separate site and service themes
+## Funding and organisational pathways
 
-### 9 Ballow Road
-
-An immediate accessible Dunwich opportunity for technology help, training, media, meetings, introductions and practical project coordination.
-
-### Men's recovery
-
-An early local concept for a separate alcohol and drug free camp on the surf side of the island. Culture, mentoring, rhythm, food, gardens and useful work form part of the opportunity. It is not presented as medical detoxification or clinical treatment.
-
-### Women and children
-
-An identified need for a separately located safe place. No site or operator is selected. Leadership, privacy, service design and pathways towards stable housing belong with the relevant women, cultural authorities and specialist organisations.
-
-### Housing
-
-A distinct pathway connecting immediate shelter, supported transition, stable homes and ageing in place. NSI Housing appears as a possible connection only.
-
-### Aged care, longevity and anti-ageing research
-
-This field joins ordinary quality of life with ambitious but properly governed research. It includes Elders, culture, mobility, cognition, reablement, sleep, nutrition, social connection, carer wellbeing, home adaptation, Aura digital twins, specialist facilities, private-pay longevity pathways and emerging rejuvenation research.
-
-The Aura material contributes three useful domains:
-
-- **Aura Clinical** for longitudinal physiological, cognitive, behavioural and lived-experience information.
-- **Aura Place** for homes, care settings, environment, routines, safety and autonomy.
-- **Aura Access** for shared access to specialist equipment and capability.
-
-The existing research architecture includes 60 sessions across 120 hours, with discovery, baseline, structured comparison, participant reflection, agreed objective measures and review. Modalities remain research questions, not declared treatments.
-
-Possible connections include Moopi Moopi Pa, NSI Housing, Yulu Burri Ba, MMEIC, Anglicare, Amity, 82 Claytons Road and a future Point Lookout site. No participation or role is assigned.
-
-### 82 Claytons Road
-
-The supplied map trace records **13,668.86 square metres**, approximately **1.37 hectares** or **3.38 acres**, with a measured perimeter of **449.21 metres**. Earlier title research records Lot 23SL3665 and 13,689 square metres.
-
-The concept includes longevity, wellbeing, Aura digital twins, research, learning, art, science, technology, space-weather simulation, film and public conversation. One asset pathway being explored is donation into a long-lived island-serving community-wealth structure. No property participation, transfer, access, Anglican support or Anglicare role is assumed.
-
-## Funding and operating vehicles
-
-The working model keeps several things distinct.
-
-### Country and cultural authority
-
-Operating on Country is not ownership of Country. A commercial, charitable or cooperative organisation does not receive cultural authority through a grant, gift, investment, building or service agreement.
-
-### 7 Mile commercial company
-
-The current 41 per cent, 39 per cent and 20 per cent working ownership split describes an Indigenous-majority company for suitable 7 Mile commercial activity. Its scope does not automatically extend to another site.
-
-### Indigenous-led not-for-profit bodies
-
-One large charity is not assumed. Recovery, safety, culture, education, housing, aged care and research may require different purposes, boards, eligibility and service responsibilities.
-
-Donations and grants follow the eligible receiving organisation and its agreed purpose. Deductible gift recipient status is not assumed.
-
-### Ready S.E.T. Co-op
-
-Ready Sustainable Employment and Training Cooperative remains hypothetical and unregistered. If formed, its possible functions include employment, training, shared equipment, member services, transport, administration and evidence between willing participants. It is not a cultural authority or owner of the other sites.
-
-### Strange But True
-
-Strange But True: Tech, art and ideas that'll help is the existing sole-trader seed for research, technology, websites, planning and communication while other structures remain under exploration.
-
-### C-Hour and community wealth
-
-C-Hour and the Braided Economy form an experimental recognition layer for genuine voluntary contribution alongside ordinary money and public-value accounting. They are not presented as settled law or a replacement currency.
-
-Community wealth, mutuals and longer-lived asset structures provide a separate field for retaining locally created value and financing useful infrastructure.
-
-## Public status language
-
-- **Immediate opportunity:** a practical focus of current discussion, not a claim of access, approval or wider authority.
-- **Early exploration:** conversations or groundwork exist, but the program and operating arrangements remain unsettled.
-- **Need identified:** a service need has been raised without a committed site or responsible organisation.
-- **Possible connection:** a relationship is being considered and participation remains unassigned.
-- **Awaiting information:** there is not yet enough agreed information for a larger public description.
-
-## Interaction and accessibility
-
-The visual system uses large DM Sans type, high contrast, glass and metallic card surfaces, distinct page heroes, a reading-progress line, gentle parallax, scroll reveals, a pointer follower on desktop and a floating section guide on longer pages.
-
-The solid all-pages menu lists all 13 public pages directly. It uses three columns on wide screens, two on tablets and one scrollable column on phones.
-
-Reduced-motion preferences disable non-essential animation. Mobile layouts keep full-size text and collapse the section guide rather than shrinking it.
+- **Country, family and cultural decisions:** Site invitation, culture, ceremony, restricted knowledge and cultural decisions sit with the relevant people. Country is not a company shareholding or charity asset.
+- **7 Mile commercial proposal:** The current 41 per cent, 39 per cent and 20 per cent working split concerns suitable commercial activity at 7 Mile. It does not automatically extend to another site.
+- **Purpose-specific not-for-profit bodies:** Different charitable purposes and services may require different organisations, boards, skills and reporting.
+- **Ready S.E.T. Co-op:** Ready Sustainable Employment and Training Cooperative remains hypothetical. Its possible field includes employment, training, members, shared equipment, transport and administration between willing participants.
+- **Strange But True:** Strange But True: Tech, art and ideas that'll help is the existing sole-trader business supporting research, technology, websites, planning and communication.
+- **C-Hour and community wealth:** These remain experimental pathways for recognising voluntary contribution, sharing assets and retaining value locally.
 
 ## Related public work
 
@@ -152,39 +76,51 @@ Reduced-motion preferences disable non-essential animation. Mobile layouts keep 
 - [Project Atlas](https://auraofintelligence.github.io/project-atlas/)
 - [Strange But True Community Ledger](https://auraofintelligence.github.io/strange-but-true/community-ledger.html)
 - [Moreton Bay Community Wealth and Mutuals](https://auraofintelligence.github.io/moreton-bay-community-wealth-and-mutuals/)
-- [Minjerribah Screen and Media Network](https://auraofintelligence.github.io/minjerribah-screen-media-network/)
-- [Straddie Makerspace Lab](https://auraofintelligence.github.io/straddie-makerspace-lab/)
+- [Minjerribah Screen & Media Network](https://auraofintelligence.github.io/minjerribah-screen-media-network/)
+- [Straddie Maker-Space Lab](https://auraofintelligence.github.io/straddie-makerspace-lab/)
 - [Straddie Tip Loop Lab](https://auraofintelligence.github.io/straddie-tip-loop-lab/)
 - [Straddie Capsule Surge Lab](https://auraofintelligence.github.io/straddie-capsule-surge-lab/)
-- [Aura Health Twin](https://auraofintelligence.github.io/aura-health-twin/)
+- [Ballow Road Sand and Screen Hub](https://auraofintelligence.github.io/ballow-road-sand-screen-hub/)
+- [Community Club Builder: Sandy Sports](https://auraofintelligence.github.io/community-club-builder-sandy-sports/)
 
-These are contextual pathways, not evidence that another project, organisation or landholder has accepted a role.
+Aura Health Twin is currently a local prototype. Its public page is still under construction, so this repository does not present the holding page as a finished workbench.
+
+## Source handling
+
+The public source page distinguishes supplied maps and local descriptions from accessible public project pages. A separate local shortlist records which documents may be suitable for later upload. Private contacts, raw consultation notes, internal prompts and unsupported claims stay out of the public site.
+
+## Design and accessibility
+
+- Atkinson Hyperlegible body text and Nunito Sans headings match the related public sites.
+- All regular text is at least one rem, with a large base size for older readers.
+- Every public page has a distinct labelled GenAI hero until suitable local photographs are available.
+- The solid menu lists all 13 pages, with Sand and Screen directly after 7 Mile.
+- Glass and metallic surfaces, gentle hero light, small parallax, magnetic buttons and one-time reveals provide a shared visual language.
+- Reduced-motion settings remove non-essential animation.
 
 ## Local check
 
-From the repository folder:
+From this repository folder:
 
 ```powershell
 npm run check
 ```
 
-The site is static HTML, CSS and JavaScript. No build step is required for GitHub Pages.
+The site uses static HTML, CSS and JavaScript. GitHub Pages does not require a build step.
 
 ## Publishing
 
-GitHub Pages publishes from the repository's `main` branch and root folder.
+GitHub Pages is configured for the repository's `main` branch and root folder. Publication is complete only after a commit is pushed, the Pages deployment succeeds and the public URL works without a signed-in session.
 
-Publication is only complete after the files are pushed, the Pages deployment succeeds and the public website is verified without relying on a signed-in session.
+## GitHub description and topics
 
-## Search description and topics
+Suggested description:
 
-Suggested GitHub description:
-
-> 7 Mile and distinct Minjerribah opportunities across living, culture, recovery, safety, housing, aged care, longevity and community wealth.
+> Public working concepts for 7 Mile and other Minjerribah sites and services across living, culture, recovery, safety, housing, ageing, research and community wealth.
 
 Suggested topics:
 
-`minjerribah`, `north-stradbroke-island`, `seven-mile`, `noonuccal`, `community-sites`, `ready-set-co-op`, `indigenous-community`, `aged-care`, `healthy-ageing`, `anti-ageing`, `longevity`, `housing`, `community-wealth`, `cultural-residencies`, `makerspace`, `digital-twins`, `australia`
+`minjerribah`, `north-stradbroke-island`, `seven-mile`, `noonuccal`, `community-sites`, `ready-set-co-op`, `indigenous-community`, `aged-care`, `healthy-ageing`, `anti-ageing`, `longevity`, `housing`, `community-wealth`, `cultural-residencies`, `makerspace`, `digital-twins`, `australia`, `sand-sports`, `screen-culture`, `outdoor-cinema`
 
 ## Licence
 
@@ -192,8 +128,4 @@ This repository uses the [Strange But True Public Source Licence](LICENCE.md).
 
 People may read, study, share and adapt the work for personal, educational, artistic, research, community and other non-commercial purposes with clear attribution. Commercial, corporate, institutional and government use requires written permission.
 
-The licence does not grant cultural authority, rights over Country, access to a site, rights in another person's contribution, or permission to use restricted cultural or personal material.
-
-## Public boundary
-
-This repository is a public concept and communication tool. It does not establish consent, endorsement, site access, a registered Ready S.E.T. Co-op, a registered charity, final company terms, planning approval, a clinical service, a medical claim, research approval or permission to collect cultural, personal or health data.
+The licence does not grant cultural authority, rights over Country, site access, rights in another person's contribution or permission to use restricted cultural or personal material.

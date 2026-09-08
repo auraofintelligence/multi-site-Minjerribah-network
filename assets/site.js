@@ -1,3 +1,5 @@
+document.documentElement.classList.add("js");
+
 const menuButton = document.querySelector("[data-menu-button]");
 const siteNav = document.querySelector("[data-site-nav]");
 const menuLabel = menuButton?.querySelector("[data-menu-label]");
@@ -60,61 +62,6 @@ if (menuButton && siteNav) {
   });
 }
 
-const canvas = document.querySelector("[data-network-canvas]");
-
-if (canvas && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const context = canvas.getContext("2d");
-  const points = [
-    [0.12, 0.3, 1.1], [0.29, 0.68, 0.8], [0.47, 0.22, 1.25],
-    [0.63, 0.57, 1], [0.79, 0.25, 0.75], [0.89, 0.72, 0.95]
-  ];
-  let frame = 0;
-
-  function resize() {
-    const ratio = Math.min(window.devicePixelRatio || 1, 2);
-    const bounds = canvas.getBoundingClientRect();
-    canvas.width = Math.round(bounds.width * ratio);
-    canvas.height = Math.round(bounds.height * ratio);
-    context.setTransform(ratio, 0, 0, ratio, 0, 0);
-  }
-
-  function draw() {
-    const width = canvas.clientWidth;
-    const height = canvas.clientHeight;
-    context.clearRect(0, 0, width, height);
-    context.lineWidth = 1;
-    context.strokeStyle = "rgba(129, 221, 214, 0.22)";
-    context.beginPath();
-    points.forEach(([x, y], index) => {
-      const px = x * width;
-      const py = y * height + Math.sin(frame * 0.006 + index) * 8;
-      if (index === 0) context.moveTo(px, py);
-      else context.lineTo(px, py);
-    });
-    context.stroke();
-
-    points.forEach(([x, y, scale], index) => {
-      const px = x * width;
-      const py = y * height + Math.sin(frame * 0.006 + index) * 8;
-      const pulse = 8 + Math.sin(frame * 0.018 + index * 1.7) * 3;
-      context.beginPath();
-      context.arc(px, py, pulse * scale, 0, Math.PI * 2);
-      context.fillStyle = index === 1 ? "rgba(255, 138, 101, 0.95)" : "rgba(197, 244, 108, 0.86)";
-      context.fill();
-      context.beginPath();
-      context.arc(px, py, (pulse + 13) * scale, 0, Math.PI * 2);
-      context.strokeStyle = "rgba(255,255,255,0.18)";
-      context.stroke();
-    });
-    frame += 1;
-    requestAnimationFrame(draw);
-  }
-
-  resize();
-  window.addEventListener("resize", resize, { passive: true });
-  draw();
-}
-
 const observer = "IntersectionObserver" in window
   ? new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -123,15 +70,16 @@ const observer = "IntersectionObserver" in window
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 })
+    }, { threshold: 0.01 })
   : null;
 
-if (observer) {
-  document.querySelectorAll("[data-reveal]").forEach((item, index) => {
-    item.style.transitionDelay = `${Math.min(index % 4, 3) * 70}ms`;
-    observer.observe(item);
+document.querySelectorAll("[data-reveal]").forEach((item) => {
+  item.querySelectorAll(".site-card, .focus-card, .editorial-grid a, .detail-card, .principle-grid article, .story-list article, .layer, .money-flow article, .pathway-strip article, .link-card, .sitemap-grid a, .source-list article").forEach((card, cardIndex) => {
+    card.style.setProperty("--card-index", Math.min(cardIndex, 8));
   });
-}
+  if (observer) observer.observe(item);
+  else item.classList.add("seen");
+});
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = window.matchMedia("(pointer: fine)").matches;
@@ -150,51 +98,31 @@ updateScrollEffects();
 window.addEventListener("scroll", updateScrollEffects, { passive: true });
 
 if (finePointer && !reducedMotion) {
-  const orb = document.createElement("div");
-  const ring = document.createElement("div");
-  orb.className = "cursor-orb";
-  ring.className = "cursor-ring";
-  orb.setAttribute("aria-hidden", "true");
-  ring.setAttribute("aria-hidden", "true");
-  document.body.append(orb, ring);
-
-  let pointerX = innerWidth / 2;
-  let pointerY = innerHeight / 2;
-  let ringX = pointerX;
-  let ringY = pointerY;
-
-  window.addEventListener("pointermove", (event) => {
-    pointerX = event.clientX;
-    pointerY = event.clientY;
-    orb.style.transform = `translate(${pointerX - 5}px, ${pointerY - 5}px)`;
-    document.body.classList.add("pointer-ready");
+  const hero = document.querySelector(".hero, .page-hero");
+  hero?.addEventListener("pointermove", (event) => {
+    const bounds = hero.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width;
+    const y = (event.clientY - bounds.top) / bounds.height;
+    hero.style.setProperty("--mx", `${x * 100}%`);
+    hero.style.setProperty("--my", `${y * 100}%`);
+    hero.style.setProperty("--hero-x", `${(x - .5) * -12}px`);
+    hero.style.setProperty("--hero-y", `${(y - .5) * -8}px`);
   }, { passive: true });
-
-  function followPointer() {
-    ringX += (pointerX - ringX) * 0.13;
-    ringY += (pointerY - ringY) * 0.13;
-    ring.style.transform = `translate(${ringX - 21}px, ${ringY - 21}px)`;
-    requestAnimationFrame(followPointer);
-  }
-  followPointer();
-
-  document.querySelectorAll("a, button").forEach((item) => {
-    item.addEventListener("pointerenter", () => document.body.classList.add("pointer-over"));
-    item.addEventListener("pointerleave", () => document.body.classList.remove("pointer-over"));
+  hero?.addEventListener("pointerleave", () => {
+    hero.style.removeProperty("--mx");
+    hero.style.removeProperty("--my");
+    hero.style.removeProperty("--hero-x");
+    hero.style.removeProperty("--hero-y");
   });
 
-  document.querySelectorAll(".site-card, .focus-card, .editorial-grid a").forEach((card) => {
-    card.addEventListener("pointermove", (event) => {
-      const box = card.getBoundingClientRect();
-      const x = (event.clientX - box.left) / box.width - 0.5;
-      const y = (event.clientY - box.top) / box.height - 0.5;
-      card.style.setProperty("--rx", `${-y * 5}deg`);
-      card.style.setProperty("--ry", `${x * 7}deg`);
-    });
-    card.addEventListener("pointerleave", () => {
-      card.style.removeProperty("--rx");
-      card.style.removeProperty("--ry");
-    });
+  document.querySelectorAll(".button.magnetic").forEach((button) => {
+    button.addEventListener("pointermove", (event) => {
+      const bounds = button.getBoundingClientRect();
+      const x = event.clientX - bounds.left - bounds.width / 2;
+      const y = event.clientY - bounds.top - bounds.height / 2;
+      button.style.transform = `translate(${x * .12}px, ${y * .16}px)`;
+    }, { passive: true });
+    button.addEventListener("pointerleave", () => button.style.removeProperty("transform"));
   });
 }
 

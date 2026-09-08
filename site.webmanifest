@@ -1,7 +1,7 @@
 {
-  "name": "Minjerribah Community Sites",
-  "short_name": "Community Sites",
-  "description": "7 Mile and distinct Minjerribah opportunities across culture, living, recovery, safety, housing, aged care, longevity and useful work.",
+  "name": "Minjerribah Site and Service Ideas",
+  "short_name": "Site Ideas",
+  "description": "Public working concepts and source trails for 7 Mile, Sand and Screen, and other Minjerribah site and service ideas.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f5efde",
