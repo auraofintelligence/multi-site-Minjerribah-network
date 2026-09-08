@@ -158,6 +158,9 @@ if (!/html\s*\{[^}]*font-size:\s*18px/s.test(css)) errors.push("styles.css: desk
 if (!/@media[^{}]*max-width:[^{]+\{[\s\S]*?html\s*\{[^}]*font-size:\s*17px/s.test(css)) {
   errors.push("styles.css: mobile base text is not locked to 17px");
 }
+if (!/@media\s*\(max-width:\s*720px\)[\s\S]*?h1\s*\{[^}]*font-size:\s*clamp\(3rem,11vw,4\.2rem\)[^}]*overflow-wrap:\s*anywhere/s.test(css)) {
+  errors.push("styles.css: mobile hero titles are not protected from long-word overflow");
+}
 if (/font-size:\s*\.[0-9]+rem/.test(css)) errors.push("styles.css: contains text smaller than the base size");
 if (/theme-ribbon|cursor-orb|network-canvas/.test(css)) errors.push("styles.css: contains a retired motion treatment");
 if (/animation:[^;]*infinite/.test(css)) errors.push("styles.css: contains a perpetual animation");

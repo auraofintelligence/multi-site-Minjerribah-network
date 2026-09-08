@@ -326,7 +326,7 @@ h1 { max-width: 12ch; margin-top: 1.5rem; font: 700 clamp(3.7rem,7vw,7.2rem)/.95
   .menu-button { gap: .45rem; padding-inline: .75rem; }
   .hero { min-height: 760px; }
   .hero-grid { padding-top: 8rem; }
-  h1 { font-size: clamp(4rem,20vw,6.5rem); }
+  h1 { max-width: min(12ch,100%); font-size: clamp(3rem,11vw,4.2rem); letter-spacing: -.035em; overflow-wrap: anywhere; }
   .section-heading, .story-grid, .layer { grid-template-columns: 1fr; }
   .section-heading p { margin-top: 1rem; }
   .principle-grid { grid-template-columns: 1fr; }
