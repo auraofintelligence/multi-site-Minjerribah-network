@@ -12,7 +12,7 @@ The subjects include living, cultural and research residencies, short stays, rec
 
 The website is not an organisation or decision-making body. Participation, permissions, site access and cultural decisions sit with the relevant people.
 
-## Thirteen public pages
+## Fourteen public pages
 
 ### Start
 
@@ -33,7 +33,8 @@ The website is not an organisation or decision-making body. Participation, permi
 
 - [`structure.html`](structure.html): possible roles for a 7 Mile commercial company, purpose-specific not-for-profit bodies, Ready S.E.T. Co-op, Strange But True, C-Hour and community wealth work.
 - [`connections.html`](connections.html): independent related public projects grouped by purpose.
-- [`sources.html`](sources.html): direct inputs, public projects and background documents awaiting an upload decision.
+- [`sources.html`](sources.html): direct inputs and public project references.
+- [`documents.html`](documents.html): 30 source files, grouped by purpose and labelled by their original status.
 - [`sitemap.html`](sitemap.html): a plain directory of every public page.
 
 ## 7 Mile working reference
@@ -83,18 +84,18 @@ This is a discussion exercise, not a final layout or commitment.
 - [Ballow Road Sand and Screen Hub](https://auraofintelligence.github.io/ballow-road-sand-screen-hub/)
 - [Community Club Builder: Sandy Sports](https://auraofintelligence.github.io/community-club-builder-sandy-sports/)
 
-Aura Health Twin is currently a local prototype. Its public page is still under construction, so this repository does not present the holding page as a finished workbench.
+Aura Health Twin is an early local prototype for longitudinal records linking health, lived experience and place. A separate Software as a Medical Device plan exists but is not yet fully developed. Its public page is still under construction.
 
 ## Source handling
 
-The public source page distinguishes supplied maps and local descriptions from accessible public project pages. A separate local shortlist records which documents may be suitable for later upload. Private contacts, raw consultation notes, internal prompts and unsupported claims stay out of the public site.
+The public source page distinguishes supplied maps and local descriptions from accessible public project pages. The source document library makes the supplied submissions, planning drafts, research conversations and handover material available in their original file formats. Publication does not convert a proposal into an agreement, a planning idea into a decision or an old research lead into a verified current fact.
 
 ## Design and accessibility
 
 - Atkinson Hyperlegible body text and Nunito Sans headings match the related public sites.
 - All regular text is at least one rem, with a large base size for older readers.
 - Every public page has a distinct labelled GenAI hero until suitable local photographs are available.
-- The solid menu lists all 13 pages, with Sand and Screen directly after 7 Mile.
+- The solid menu lists the 13 main destinations, with Sand and Screen directly after 7 Mile. The source document library is linked from the Source Trail and full site map.
 - Glass and metallic surfaces, gentle hero light, small parallax, magnetic buttons and one-time reveals provide a shared visual language.
 - Reduced-motion settings remove non-essential animation.
 

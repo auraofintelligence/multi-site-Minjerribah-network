@@ -22,6 +22,7 @@ const publicPages = [
   "structure.html",
   "connections.html",
   "sources.html",
+  "documents.html",
   "sitemap.html",
 ];
 
@@ -68,7 +69,7 @@ for (const file of htmlFiles) {
     }
   }
 
-  const expectedCurrent = publicPages.includes(file) ? file : null;
+  const expectedCurrent = mainNavigation.some(([page]) => page === file) ? file : null;
   const currentLinks = navMatch ? [...navMatch[0].matchAll(/<a\b[^>]*href="([^"]+)"[^>]*aria-current="page"/g)].map((match) => match[1]) : [];
   if (expectedCurrent && (currentLinks.length !== 1 || currentLinks[0] !== expectedCurrent)) {
     errors.push(`${file}: current-page highlight does not match ${expectedCurrent}`);
@@ -185,6 +186,19 @@ if (!sevenMile.includes("Gemini Flash guestimate")) errors.push("seven-mile.html
 if (!sevenMile.includes("Vertical Tower Farm and Seedling Hub")) errors.push("seven-mile.html: missing the 1,000 square metre tower farm allocation");
 if (!/about eight footy fields/i.test(sevenMile) || !sevenMile.includes("about 74 m² each") || !sevenMile.includes("about 65 m² each")) errors.push("seven-mile.html: missing the plain-language scale and per-place footprints");
 if (/Hard Figures/i.test(sevenMile)) errors.push("seven-mile.html: presents the guestimate as hard figures");
+
+const ageingLongevity = await readFile(join(rootPath, "ageing-longevity.html"), "utf8");
+if (!ageingLongevity.includes("Aura Health Twin is an early local prototype")) errors.push("ageing-longevity.html: overstates the Aura Health Twin prototype status");
+if (!ageingLongevity.includes("Software as a Medical Device plan exists, but the clinical software and regulatory pathway are not fully developed")) errors.push("ageing-longevity.html: missing the unfinished SaMD distinction");
+if (!ageingLongevity.includes("60 two-hour sessions") || !ageingLongevity.includes("Hyperbaric therapy is the setting for the full sequence")) errors.push("ageing-longevity.html: misstates the proposed 60-session hyperbaric journey");
+if (/Possible later study areas named in the source material include/.test(ageingLongevity) || /track first, treat with clinicians/i.test(ageingLongevity)) errors.push("ageing-longevity.html: contains superseded health research wording");
+
+const sourceDocuments = (await readdir(join(rootPath, "source-documents"), { withFileTypes: true })).filter((entry) => entry.isFile());
+if (sourceDocuments.length !== 30) errors.push(`source-documents: expected 30 public source files, found ${sourceDocuments.length}`);
+const documentsPage = await readFile(join(rootPath, "documents.html"), "utf8");
+for (const entry of sourceDocuments) {
+  if (!documentsPage.includes(`source-documents/${entry.name}`)) errors.push(`documents.html: missing source file link ${entry.name}`);
+}
 
 const readme = await readFile(join(rootPath, "README.md"), "utf8");
 if (/DM Sans|pointer follower|Public status language|auraofintelligence\.github\.io\/aura-health-twin/.test(readme)) {
