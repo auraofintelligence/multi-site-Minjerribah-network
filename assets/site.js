@@ -74,7 +74,7 @@ const observer = "IntersectionObserver" in window
   : null;
 
 document.querySelectorAll("[data-reveal]").forEach((item) => {
-  item.querySelectorAll(".site-card, .focus-card, .editorial-grid a, .detail-card, .principle-grid article, .story-list article, .layer, .money-flow article, .pathway-strip article, .link-card, .sitemap-grid a, .source-list article").forEach((card, cardIndex) => {
+  item.querySelectorAll(".site-card, .focus-card, .editorial-grid a, .detail-card, .principle-grid article, .story-list article, .layer, .money-flow article, .pathway-strip article, .link-card, .sitemap-grid a, .source-list article, .builder-jump a, .organisation-card, .brief-grid article").forEach((card, cardIndex) => {
     card.style.setProperty("--card-index", Math.min(cardIndex, 8));
   });
   if (observer) observer.observe(item);

@@ -44,7 +44,7 @@ This repository presents a public working proposal for distinct community opport
 
 ## Navigation and checks
 
-- The solid all-pages menu links to all 13 public pages, with Home first, then 7 Mile, then Sand and Screen, followed by every detail and context page.
+- The solid all-pages menu links to all 14 main destinations, with Home first, then 7 Mile, then Sand and Screen, followed by every detail and context page.
 - Each major theme has a substantial page of its own.
 - Every public page appears in the human-readable site map.
 - Every public page has previous and next navigation and a return-to-top control.

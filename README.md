@@ -12,7 +12,7 @@ The subjects include living, cultural and research residencies, short stays, rec
 
 The website is not an organisation or decision-making body. Participation, permissions, site access and cultural decisions sit with the relevant people.
 
-## Fourteen public pages
+## Fifteen public pages
 
 ### Start
 
@@ -31,6 +31,7 @@ The website is not an organisation or decision-making body. Participation, permi
 
 ### Funding and references
 
+- [`organisation-builder.html`](organisation-builder.html): a component-by-component setup guide covering likely organisational starting points, boundaries and decisions before registration.
 - [`structure.html`](structure.html): possible roles for a 7 Mile commercial company, purpose-specific not-for-profit bodies, Ready S.E.T. Co-op, Strange But True, C-Hour and community wealth work.
 - [`connections.html`](connections.html): independent related public projects grouped by purpose.
 - [`sources.html`](sources.html): direct inputs and public project references.
@@ -95,7 +96,7 @@ The public source page distinguishes supplied maps and local descriptions from a
 - Atkinson Hyperlegible body text and Nunito Sans headings match the related public sites.
 - All regular text is at least one rem, with a large base size for older readers.
 - Every public page has a distinct labelled GenAI hero until suitable local photographs are available.
-- The solid menu lists the 13 main destinations, with Sand and Screen directly after 7 Mile. The source document library is linked from the Source Trail and full site map.
+- The solid menu lists the 14 main destinations, with Sand and Screen directly after 7 Mile. The source document library is linked from the Source Trail and full site map.
 - Glass and metallic surfaces, gentle hero light, small parallax, magnetic buttons and one-time reveals provide a shared visual language.
 - Reduced-motion settings remove non-essential animation.
 

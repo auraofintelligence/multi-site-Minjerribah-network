@@ -19,6 +19,7 @@ const publicPages = [
   "housing.html",
   "ageing-longevity.html",
   "claytons-road.html",
+  "organisation-builder.html",
   "structure.html",
   "connections.html",
   "sources.html",
@@ -36,6 +37,7 @@ const mainNavigation = [
   ["housing.html", "Housing pathways"],
   ["ageing-longevity.html", "Aged care and longevity"],
   ["claytons-road.html", "82 Claytons Road"],
+  ["organisation-builder.html", "Organisation builder"],
   ["structure.html", "Funding pathways"],
   ["connections.html", "Related public work"],
   ["sources.html", "Source trail"],
@@ -195,6 +197,31 @@ if (!ageingLongevity.includes("Aura Health Twin is an early local prototype")) e
 if (!ageingLongevity.includes("Software as a Medical Device plan exists, but the clinical software and regulatory pathway are not fully developed")) errors.push("ageing-longevity.html: missing the unfinished SaMD distinction");
 if (!ageingLongevity.includes("60 two-hour sessions") || !ageingLongevity.includes("Hyperbaric therapy is the setting for the full sequence")) errors.push("ageing-longevity.html: misstates the proposed 60-session hyperbaric journey");
 if (/Possible later study areas named in the source material include/.test(ageingLongevity) || /track first, treat with clinicians/i.test(ageingLongevity)) errors.push("ageing-longevity.html: contains superseded health research wording");
+
+const organisationBuilder = await readFile(join(rootPath, "organisation-builder.html"), "utf8");
+for (const requiredText of [
+  "7 Mile commercial company",
+  "7 Mile public-benefit body",
+  "9 Ballow Road public doorway",
+  "Sand and Screen programme",
+  "Surf-side men's alcohol and drug free camp",
+  "Safe place for women and children",
+  "Housing and supported living",
+  "Aged care and Elders services",
+  "Longevity and rejuvenation research",
+  "Aura Health Twin and specialist technology",
+  "82 Claytons Road, Amity",
+  "Ready S.E.T. Co-op",
+  "Strange But True",
+  "Community wealth and C-Hour",
+]) {
+  if (!organisationBuilder.includes(requiredText)) errors.push(`organisation-builder.html: missing component ${requiredText}`);
+}
+if (!organisationBuilder.includes("The 41 per cent, 39 per cent and 20 per cent split applies only to this proposed 7 Mile commercial vehicle")) errors.push("organisation-builder.html: does not scope the working split to 7 Mile");
+if (!organisationBuilder.includes("Ready Sustainable Employment and Training Cooperative is proposed and not registered")) errors.push("organisation-builder.html: overstates Ready S.E.T. Co-op status");
+if (!organisationBuilder.includes("Country, family rights, Noonuccal cultural authority")) errors.push("organisation-builder.html: missing the Country and cultural authority boundary");
+if (!organisationBuilder.includes("Software as a Medical Device plan exists, but the clinical software and regulatory pathway are not fully developed")) errors.push("organisation-builder.html: overstates the Aura Health Twin pathway");
+if (/Cyril|Josh|Tappy|Jappy/i.test(organisationBuilder)) errors.push("organisation-builder.html: includes a private individual");
 
 const sourceDocuments = (await readdir(join(rootPath, "source-documents"), { withFileTypes: true })).filter((entry) => entry.isFile());
 if (sourceDocuments.length !== 30) errors.push(`source-documents: expected 30 public source files, found ${sourceDocuments.length}`);
