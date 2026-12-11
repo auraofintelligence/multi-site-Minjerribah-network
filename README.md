@@ -38,6 +38,10 @@ The website is not an organisation or decision-making body. Participation, permi
 - [`documents.html`](documents.html): 30 source files, grouped by purpose and labelled by their original status.
 - [`sitemap.html`](sitemap.html): a plain directory of every public page.
 
+## 7 Mile planning workbench
+
+The tasks, document briefs, committee desks and Webmaster profile for 7 Mile live in [7-mile-admin-prep](https://auraofintelligence.github.io/7-mile-admin-prep/). This site keeps the concept; the workbench keeps the work. Changes to what could sit on the land are made here first.
+
 ## 7 Mile working reference
 
 The current site description is approximately **15 acres**.
@@ -74,7 +78,7 @@ This is a discussion exercise, not a final layout or commitment.
 ## Related public work
 
 - [Ready S.E.T. Co-op Cultural Intelligence Node](https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/projects.html)
-- [Ready S.E.T. Co-op Trust Hub](https://auraofintelligence.github.io/ready-set-co-op-trust-hub/)
+- [Ready S.E.T. Co-op Trust Hub](https://readysetco-op.com/)
 - [Project Atlas](https://auraofintelligence.github.io/project-atlas/)
 - [Strange But True Community Ledger](https://auraofintelligence.github.io/strange-but-true/community-ledger.html)
 - [Moreton Bay Community Wealth and Mutuals](https://auraofintelligence.github.io/moreton-bay-community-wealth-and-mutuals/)
